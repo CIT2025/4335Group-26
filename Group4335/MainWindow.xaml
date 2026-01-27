@@ -71,7 +71,7 @@
 				<TextBlock Grid.Row="19">20. Шаймарданов Адель Ахатович</TextBlock>
 
 				<!-- Места для добавления элементов управления (кнопок) -->
-				<Button Grid.Row="13" 
+				<Button Grid.Row="14" 
                         Grid.Column="1" 
                         Content="Информация" 
                         Width="100"
